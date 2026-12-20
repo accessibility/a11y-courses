@@ -52,6 +52,7 @@ Courses, webinars, educational videos, and more, offered in web accessibility. A
    - [June 2017 Playlist (YouTube)](https://www.youtube.com/playlist?list=PL95LOQw9SLWwqX2xoYidVO2YA7gknhmcx)
    - [2016 Playlist (YouTube)](https://www.youtube.com/playlist?list=PL95LOQw9SLWxmcZtzBiFuT9HAJKFJnl2n)
    - [2014 Playlist (YouTube)](https://www.youtube.com/playlist?list=PL95LOQw9SLWzKYfjwmx6edsP1Exs83CKc)
+- [AxeCon] (https://www.deque.com/axe-con/)
 - [Knowbility's AccessU](https://www.knowbility.org/education/accessu/)
 - [Web4All](http://w4a.info)
 - [ZeroCon](https://conference.zeroproject.org/)
